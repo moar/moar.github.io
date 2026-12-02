@@ -1,26 +1,33 @@
 {
   "seen_ids": [
-    "6a24a9287c4c5464f33ae0aa",
-    "69b611ad7b66766ff3dbf803",
-    "6a81a0f6926b1d60e686e927",
-    "68fd599e5170e849fda93e31",
-    "67fbe26d2308cf3c390f8f03",
-    "6772432d2feafa4dfe15a7f0",
-    "69942195b365c50b0cf29377",
-    "66dd3fbf1374e43438bb1e2b",
-    "672e0476dae88459a5e3aeb8",
+    "5f1cda0729995265e44d325d",
+    "5f1cda8329995265e44d3b39",
+    "5f1cdcd829995265e44d6030",
     "5fefc0355ef7443267ee97eb",
     "5fefc0365ef7443267ee97f9",
     "5fefc0455ef7443267ee9905",
-    "5f1cdcd829995265e44d6030",
-    "5f1cda8329995265e44d3b39",
-    "5f1cda0729995265e44d325d"
+    "66dd3fbf1374e43438bb1e2b",
+    "672e0476dae88459a5e3aeb8",
+    "6772432d2feafa4dfe15a7f0",
+    "67fbe26d2308cf3c390f8f03",
+    "68fd599e5170e849fda93e31",
+    "69942195b365c50b0cf29377",
+    "69b611ad7b66766ff3dbf803",
+    "6a24a9287c4c5464f33ae0aa",
+    "6a81a0f6926b1d60e686e927",
+    "6af0109243346e02a378c6d4"
   ],
   "publications": [
     {
       "id": "6a24a9287c4c5464f33ae0aa",
       "title": "A Probabilistic Physics-Aware Battery Health Management Approach for Inspection Drone Operations",
       "venue": "Engineering Asset Management Review (Springer Science and Business Media Deutschland GmbH), pp. 243-267",
+      "year": "2026"
+    },
+    {
+      "id": "6af0109243346e02a378c6d4",
+      "title": "Bayesian neural networks with physics-based priors for robust battery health assessment",
+      "venue": "Scientific Reports, Vol. 16, Núm. 1",
       "year": "2026"
     },
     {
